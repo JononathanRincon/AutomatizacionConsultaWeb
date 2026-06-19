@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automatizador de Prospectos de Empresas - Colombia
 
 Este script de automatización en Python está diseñado para completar de forma inteligente una lista de empresas en Excel (`prospecto_empresas_Bogota.xlsx`), buscando en Internet sus teléfonos conmutadores/celulares y contactos clave de LinkedIn (CEO, Gerentes, Directores, TI, etc.).
@@ -42,3 +43,6 @@ Este script de automatización en Python está diseñado para completar de forma
    - Si en algún momento la búsqueda se bloquea y aparece un CAPTCHA en el navegador, el script pitará y te mostrará un mensaje en la terminal indicándote que lo resuelvas.
    - Resuelve el CAPTCHA en el navegador visible y, una vez que la página vuelva a mostrar los resultados de búsqueda normales, el script continuará procesando por sí solo. No necesitas tocar la consola.
 7. Al finalizar la tanda seleccionada, el navegador se cerrará automáticamente y podrás abrir tu archivo Excel para ver los nuevos datos actualizados.
+=======
+# AutomatizacionConsultaWeb
+>>>>>>> a0927be112bfd9e1efb12029cc1d614bacdff3cd
